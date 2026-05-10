@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Лабораторна робота №2</title>
+</head>
+<body>
+    <a href="../index.html">На головну</a>
+
+    <h1>Лабораторна робота №2</h1>
+    <h2>ТЕМА. Створення форм за допомогою HTML.</h2>
+    <p><strong>НАВЧАЛЬНА МЕТА:</strong> навчитися створювати форми і вказувати обробників форм, навчитися створювати елементи керування форми.</p>
+
+    <h3>Форма реєстрації на сайті</h3>
+
+    <form action="handler.php" method="post">
+        <fieldset>
+            <legend>Персональна інформація</legend>
+
+            <label for="surname">Прізвище:</label><br>
+            <input type="text" id="surname" name="surname" required><br><br>
+
+            <label for="name">Ім’я:</label><br>
+            <input type="text" id="name" name="name" required><br><br>
+
+            <label for="patronymic">По батькові:</label><br>
+            <input type="text" id="patronymic" name="patronymic" required><br><br>
+
+            <label for="password">Пароль:</label><br>
+            <input type="password" id="password" name="password" required><br><br>
+
+            <label>Стать: </label>
+            <input type="radio" id="male" name="gender" value="Ч" checked>
+            <label for="male">Ч</label>
+            <input type="radio" id="female" name="gender" value="Ж">
+            <label for="female">Ж</label><br><br>
+
+            <label for="birthdate">Дата народження: </label>
+            <input type="date"><br><br>
+
+            <label for="education">Освіта повна: </label>
+            <select id="education" name="education">
+                <option value="incomplete_secondary">неповна середня</option>
+                <option value="complete_secondary">повна середня</option>
+                <option value="incomplete_higher">неповна вища</option>
+                <option value="higher">вища</option>
+            </select><br>
+        </fieldset>
+    </form>
+</body>
+</html>

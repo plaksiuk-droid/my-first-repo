@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Лабораторна робота №1</title>
+    <style>
+        td, th{
+            border: 1px solid #666;
+            padding: 5px 10px;
+        }
+        table{
+            border-collapse: collapse;
+            margin: 20px auto;
+        }
+        tfoot td {
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <a href="../index.html">На головну</a>
+        <h1>Лабораторна робота №1</h1>
+        <p><strong>ТЕМА:</strong>Створення html-документів з таблицями.</p>
+        <p><strong>МЕТА:</strong>навчитися створювати таблиці заданого розміру; навчитися об'єднувати ячейки по горизонталі і вертикалі; навчитися створювати фіксовані таблиці.</p>
+    </header>
+    <h2><div style="text-align: center;">Таблиця:</div></h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Альбоми</th>
+                <th>Рік</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr><td>Transmissions</td><td>1993</td></tr>
+            <tr><td>Luciana</td><td>1994</td></tr>
+            <tr><td>Beyond</td><td>1995</td></tr>
+            <tr><td>Bible of Dreams</td><td>1997</td></tr>
+            <tr><td>Shango</td><td>2000</td></tr>
+            <tr><td>Labyrinth</td><td>2004</td></tr>
+            <tr><td>Gods & Monsters</td><td>2008</td></tr>
+            <tr><td>Inside The Reactor</td><td>2011</td></tr>
+            <tr><td>The Golden Sun Of The Great East</td><td>2013</td></tr>
+        </tbody>
+    </table>
+
+    <h2><div style="text-align: center;">Таблиця фруктів з об'єднанням комірок</div></h2>
+    <table>
+        <tr>
+            <td>яблука</td>
+            <td rowspan="3">апельсини</td>
+            <td>персики</td>
+        </tr>
+        <tr>
+            <td>банани</td>
+            <td rowspan="2">ананаси</td>
+        </tr>
+        <tr>
+            <td>авокадо</td>
+        </tr>
+    </table>
+</body>
+</html>

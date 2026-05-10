@@ -1,0 +1,85 @@
+body{
+    background: radial-gradient(circle, #4ade80, #0c4abe);
+}
+
+/* Загальні налаштування для body (пункт 8) */
+body {
+    margin: 0;
+    padding: 0;
+}
+
+
+.k {
+    width: 200px;
+    height: 200px;
+    background-color: #99ff99; 
+    border: 3px solid #009933; 
+    float: left;              
+    margin-left: 3px;          
+}
+
+/* Для світлофора */
+.traffic-container {
+    display: flex; 
+}
+
+.traffic-block {
+    height: 100vh; 
+    flex: 1;       
+}
+
+.green  { background-color: #99ff99; }
+.yellow { background-color: yellow; }
+.red    { background-color: red; }
+
+/* Для blocks.html (пункт 10) */
+.absolute-block {
+    position: absolute;
+    width: 200px;
+    height: 200px;
+}
+
+.block1 {
+    width: 200px;
+    height: 200px;
+    border-top: 3px solid red;
+    border-right: 3px dashed blue;
+    border-bottom: 3px dotted green;
+    border-left: 3px double black;
+    position: absolute;
+    top: 300px;
+    left: 60px;
+    z-index: 30;
+}
+
+.block2 {
+    width: 200px;
+    height: 200px;
+    background-image: url("bg1.gif");
+    position: absolute;
+    top: 320px;
+    left: 80px;
+    z-index: 20;
+}
+
+.block3 {
+    width: 200px;
+    height: 200px;
+    background-color: yellow;
+    position: absolute;
+    top: 340px;
+    left: 100px;
+    z-index: 10;
+}
+
+/* Для шапки */
+.header {
+    margin: 0 auto;
+    min-width: 600px;
+    max-width: 1200px;
+    background-color: #555;
+    color: white;
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+}
